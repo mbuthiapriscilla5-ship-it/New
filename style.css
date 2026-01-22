@@ -1,0 +1,33 @@
+h1{
+    font-family: fantasy;
+    font-weight: bolder;
+    font-size: xx-large;
+    color: lightcoral
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    color: violet;
+}
+body{
+    background-color: linen;
+}
+a:link{
+    color: olivedrab;
+}
+a:active{
+    color: slateblue;
+}
+a:visited{
+    color: teal;
+}
+p{
+    font-style: normal;
+    line-height: normal;
+    text-align:justify;
+}
+li{
+    display: -webkit-inline-flex;
+    margin-right: 20px;
+    padding-right: 10px;
+}
